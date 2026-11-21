@@ -1,7 +1,7 @@
 window.EXTRA_GALLERY = [
   {
     "src": "assets/images/theo-new-001.webp",
-    "title": "산타 테오 3",
+    "title": "산타 테오 1",
     "groups": [
       "코스튬"
     ]
@@ -15,7 +15,7 @@ window.EXTRA_GALLERY = [
   },
   {
     "src": "assets/images/theo-new-003.webp",
-    "title": "겨울 왕자 3",
+    "title": "겨울 왕자 2",
     "groups": [
       "코스튬"
     ]
@@ -43,14 +43,14 @@ window.EXTRA_GALLERY = [
   },
   {
     "src": "assets/images/theo-new-007.webp",
-    "title": "루돌프 테오 5",
+    "title": "루돌프 테오 4",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-008.webp",
-    "title": "루돌프 테오 6",
+    "title": "루돌프 테오 5",
     "groups": [
       "코스튬"
     ]
@@ -120,14 +120,14 @@ window.EXTRA_GALLERY = [
   },
   {
     "src": "assets/images/theo-new-018.webp",
-    "title": "리본 선물 11",
+    "title": "리본 선물 10",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-019.webp",
-    "title": "리본 선물 12",
+    "title": "리본 선물 11",
     "groups": [
       "코스튬"
     ]
@@ -148,133 +148,133 @@ window.EXTRA_GALLERY = [
   },
   {
     "src": "assets/images/theo-new-022.webp",
-    "title": "손끝 하트 3",
+    "title": "손끝 하트 2",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-023.webp",
-    "title": "손끝 하트 4",
+    "title": "손끝 하트 3",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-024.webp",
-    "title": "손끝 하트 5",
+    "title": "손끝 하트 4",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-025.webp",
-    "title": "손끝 하트 8",
+    "title": "손끝 하트 5",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-026.webp",
-    "title": "손끝 하트 9",
+    "title": "손끝 하트 6",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-027.webp",
-    "title": "손끝 하트 11",
+    "title": "손끝 하트 7",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-028.webp",
-    "title": "손끝 하트 12",
+    "title": "손끝 하트 8",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-029.webp",
-    "title": "산타 테오 4",
+    "title": "산타 테오 3",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-030.webp",
-    "title": "산타 테오 5",
+    "title": "산타 테오 4",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-031.webp",
-    "title": "산타 테오 6",
+    "title": "산타 테오 5",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-032.webp",
-    "title": "산타 테오 7",
+    "title": "산타 테오 6",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-033.webp",
-    "title": "산타 테오 9",
+    "title": "산타 테오 7",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-034.webp",
-    "title": "산타 테오 10",
+    "title": "산타 테오 8",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-035.webp",
-    "title": "산타 테오 12",
+    "title": "산타 테오 9",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-036.webp",
-    "title": "산타 테오 13",
+    "title": "산타 테오 10",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-037.webp",
-    "title": "산타 테오 14",
+    "title": "산타 테오 11",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-038.webp",
-    "title": "산타 테오 15",
+    "title": "산타 테오 12",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-039.webp",
-    "title": "산타 테오 17",
+    "title": "산타 테오 13",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-040.webp",
-    "title": "산타 테오 18",
+    "title": "산타 테오 14",
     "groups": [
       "코스튬"
     ]
@@ -421,7 +421,7 @@ window.EXTRA_GALLERY = [
   },
   {
     "src": "assets/images/theo-new-061.webp",
-    "title": "크리스마스 플러팅 7",
+    "title": "크리스마스 플러팅 1",
     "groups": [
       "플러팅"
     ]
@@ -435,147 +435,147 @@ window.EXTRA_GALLERY = [
   },
   {
     "src": "assets/images/theo-new-063.webp",
-    "title": "크리스마스 플러팅 1",
-    "groups": [
-      "코스튬"
-    ]
-  },
-  {
-    "src": "assets/images/theo-new-064.webp",
     "title": "크리스마스 플러팅 2",
     "groups": [
       "코스튬"
     ]
   },
   {
-    "src": "assets/images/theo-new-065.webp",
+    "src": "assets/images/theo-new-064.webp",
     "title": "크리스마스 플러팅 3",
     "groups": [
       "코스튬"
     ]
   },
   {
-    "src": "assets/images/theo-new-066.webp",
+    "src": "assets/images/theo-new-065.webp",
     "title": "크리스마스 플러팅 4",
     "groups": [
       "코스튬"
     ]
   },
   {
-    "src": "assets/images/theo-new-067.webp",
+    "src": "assets/images/theo-new-066.webp",
     "title": "크리스마스 플러팅 5",
     "groups": [
       "코스튬"
     ]
   },
   {
-    "src": "assets/images/theo-new-068.webp",
+    "src": "assets/images/theo-new-067.webp",
     "title": "크리스마스 플러팅 6",
+    "groups": [
+      "코스튬"
+    ]
+  },
+  {
+    "src": "assets/images/theo-new-068.webp",
+    "title": "크리스마스 플러팅 7",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-069.webp",
-    "title": "손키스 8",
+    "title": "손키스 1",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-070.webp",
-    "title": "눈물 22",
+    "title": "눈물 1",
     "groups": [
       "눈물"
     ]
   },
   {
     "src": "assets/images/theo-new-071.webp",
-    "title": "눈물 3",
+    "title": "눈물 2",
     "groups": [
       "눈물"
     ]
   },
   {
     "src": "assets/images/theo-new-072.webp",
-    "title": "눈물 5",
+    "title": "눈물 3",
     "groups": [
       "눈물"
     ]
   },
   {
     "src": "assets/images/theo-new-073.webp",
-    "title": "눈물 12",
+    "title": "눈물 4",
     "groups": [
       "눈물"
     ]
   },
   {
     "src": "assets/images/theo-new-074.webp",
-    "title": "눈물 20",
+    "title": "눈물 5",
     "groups": [
       "눈물"
     ]
   },
   {
     "src": "assets/images/theo-new-075.webp",
-    "title": "눈물 21",
+    "title": "눈물 6",
     "groups": [
       "눈물"
     ]
   },
   {
     "src": "assets/images/theo-new-076.webp",
-    "title": "놀란 테오 3",
-    "groups": [
-      "일상"
-    ]
-  },
-  {
-    "src": "assets/images/theo-new-077.webp",
     "title": "놀란 테오 1",
     "groups": [
       "일상"
     ]
   },
   {
+    "src": "assets/images/theo-new-077.webp",
+    "title": "놀란 테오 2",
+    "groups": [
+      "일상"
+    ]
+  },
+  {
     "src": "assets/images/theo-new-078.webp",
-    "title": "겨우살이 플러팅 6",
+    "title": "겨우살이 플러팅 1",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-079.webp",
-    "title": "겨우살이 플러팅 3",
+    "title": "겨우살이 플러팅 2",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-080.webp",
-    "title": "겨우살이 플러팅 4",
+    "title": "겨우살이 플러팅 3",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-081.webp",
-    "title": "겨우살이 플러팅 7",
+    "title": "겨우살이 플러팅 4",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-082.webp",
-    "title": "눈사람 만들기 5",
+    "title": "눈사람 만들기 1",
     "groups": [
       "일상"
     ]
   },
   {
     "src": "assets/images/theo-new-083.webp",
-    "title": "눈사람 만들기 4",
+    "title": "눈사람 만들기 2",
     "groups": [
       "일상"
     ]
@@ -603,98 +603,98 @@ window.EXTRA_GALLERY = [
   },
   {
     "src": "assets/images/theo-new-087.webp",
-    "title": "샴페인 한 잔 2",
+    "title": "샴페인 한 잔 1",
     "groups": [
       "일상"
     ]
   },
   {
     "src": "assets/images/theo-new-088.webp",
-    "title": "사랑의 총알 8",
+    "title": "사랑의 총알 1",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-089.webp",
-    "title": "손을 내밀며 2",
+    "title": "손을 내밀며 1",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-090.webp",
-    "title": "크리스마스 선물 5",
+    "title": "크리스마스 선물 1",
     "groups": [
       "코스튬"
     ]
   },
   {
     "src": "assets/images/theo-new-091.webp",
-    "title": "손등의 키스 5",
+    "title": "손등의 키스 1",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-092.webp",
-    "title": "손키스 8",
+    "title": "손키스 2",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-093.webp",
-    "title": "손키스 5",
+    "title": "손키스 3",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-094.webp",
-    "title": "손키스 6",
+    "title": "손키스 4",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-095.webp",
-    "title": "하트 6",
-    "groups": [
-      "플러팅"
-    ]
-  },
-  {
-    "src": "assets/images/theo-new-096.webp",
     "title": "하트 1",
     "groups": [
       "플러팅"
     ]
   },
   {
-    "src": "assets/images/theo-new-097.webp",
+    "src": "assets/images/theo-new-096.webp",
     "title": "하트 2",
     "groups": [
       "플러팅"
     ]
   },
   {
-    "src": "assets/images/theo-new-098.webp",
+    "src": "assets/images/theo-new-097.webp",
     "title": "하트 3",
     "groups": [
       "플러팅"
     ]
   },
   {
+    "src": "assets/images/theo-new-098.webp",
+    "title": "하트 4",
+    "groups": [
+      "플러팅"
+    ]
+  },
+  {
     "src": "assets/images/theo-new-099.webp",
-    "title": "수줍은 미소 15",
+    "title": "수줍은 미소 1",
     "groups": [
       "첫사랑"
     ]
   },
   {
     "src": "assets/images/theo-new-100.webp",
-    "title": "수줍은 미소 3",
+    "title": "수줍은 미소 2",
     "groups": [
       "첫사랑"
     ]
@@ -715,7 +715,7 @@ window.EXTRA_GALLERY = [
   },
   {
     "src": "assets/images/theo-new-103.webp",
-    "title": "자신만만한 테오 3",
+    "title": "자신만만한 테오 1",
     "groups": [
       "플러팅"
     ]
@@ -778,28 +778,28 @@ window.EXTRA_GALLERY = [
   },
   {
     "src": "assets/images/theo-new-112.webp",
-    "title": "플러팅 5",
+    "title": "플러팅 2",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-113.webp",
-    "title": "피식 웃으며 3",
+    "title": "피식 웃으며 1",
     "groups": [
       "플러팅"
     ]
   },
   {
     "src": "assets/images/theo-new-114.webp",
-    "title": "화난 테오 5",
+    "title": "화난 테오 1",
     "groups": [
       "일상"
     ]
   },
   {
     "src": "assets/images/theo-new-115.webp",
-    "title": "화난 테오 1",
+    "title": "화난 테오 2",
     "groups": [
       "일상"
     ]
@@ -812,3 +812,17 @@ window.EXTRA_GALLERY = [
     ]
   }
 ];
+
+// 이미지 추가·삭제 시 표시 제목의 번호를 같은 이름별로 자동 정리합니다.
+// 이미지 파일명·배치 순서·앨범 분류는 변경하지 않습니다.
+(function renumberGalleryTitles() {
+  const counters = new Map();
+  for (const image of window.EXTRA_GALLERY) {
+    const match = typeof image.title === 'string' && image.title.match(/^(.*?)\s+(\d+)$/u);
+    if (!match) continue;
+    const name = match[1].trim();
+    const next = (counters.get(name) || 0) + 1;
+    counters.set(name, next);
+    image.title = `${name} ${next}`;
+  }
+})();
